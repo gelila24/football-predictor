@@ -1,0 +1,989 @@
+{
+  "league": "Premier League",
+  "generated_at": "2026-12-12T09:42:32.047888+00:00",
+  "disclaimer": "Probabilities, not guarantees. For information and entertainment only.",
+  "model_track_record": {
+    "n": 910,
+    "accuracy": 0.5043956043956044,
+    "log_loss": 0.9993416634832886,
+    "brier": 0.5977975803941006,
+    "rps": 0.19905126924134667,
+    "bookmakers": {
+      "n": 910,
+      "accuracy": 0.5010989010989011,
+      "log_loss": 0.9998330498680381,
+      "brier": 0.5981130447613915,
+      "rps": 0.19931191609100624
+    },
+    "most_common_result": {
+      "n": 910,
+      "accuracy": 0.3989010989010989,
+      "log_loss": 1.0883684290741114,
+      "brier": 0.6597101799299603,
+      "rps": 0.22805035623716946
+    },
+    "reliability": [
+      {
+        "bucket": "0-20%",
+        "n": 425,
+        "predicted": 0.143,
+        "actual": 0.153
+      },
+      {
+        "bucket": "20-35%",
+        "n": 1294,
+        "predicted": 0.275,
+        "actual": 0.27
+      },
+      {
+        "bucket": "35-50%",
+        "n": 633,
+        "predicted": 0.414,
+        "actual": 0.408
+      },
+      {
+        "bucket": "50-65%",
+        "n": 264,
+        "predicted": 0.563,
+        "actual": 0.572
+      },
+      {
+        "bucket": "65-80%",
+        "n": 97,
+        "predicted": 0.71,
+        "actual": 0.732
+      },
+      {
+        "bucket": "80-100%",
+        "n": 17,
+        "predicted": 0.837,
+        "actual": 0.882
+      }
+    ],
+    "seasons": [
+      {
+        "season": "2023/24",
+        "n": 380,
+        "accuracy": 0.45789473684210524
+      },
+      {
+        "season": "2024/25",
+        "n": 380,
+        "accuracy": 0.5342105263157895
+      },
+      {
+        "season": "2025/26",
+        "n": 150,
+        "accuracy": 0.5466666666666666
+      }
+    ]
+  },
+  "blend_weights": {
+    "gbm": 0.058,
+    "logit": 0.0,
+    "dc": 0.17,
+    "market": 0.773
+  },
+  "predictions": [
+    {
+      "kickoff": "2025-11-28T15:00:00Z",
+      "home": "Team C",
+      "away": "Team D",
+      "probabilities": {
+        "home": 0.6471,
+        "draw": 0.2234,
+        "away": 0.1295
+      },
+      "most_likely": "home",
+      "confidence": "high",
+      "expected_goals": {
+        "home": 1.94,
+        "away": 0.79
+      },
+      "markets": {
+        "over_1_5": 0.7588,
+        "over_2_5": 0.5125,
+        "over_3_5": 0.2941,
+        "btts": 0.4811,
+        "home_clean_sheet": 0.4495,
+        "away_clean_sheet": 0.1364,
+        "top_scorelines": [
+          {
+            "score": "1-0",
+            "prob": 0.1298
+          },
+          {
+            "score": "2-0",
+            "prob": 0.1216
+          },
+          {
+            "score": "1-1",
+            "prob": 0.1061
+          },
+          {
+            "score": "2-1",
+            "prob": 0.1023
+          },
+          {
+            "score": "3-0",
+            "prob": 0.0762
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 0.7,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.6545,
+        "draw": 0.2267,
+        "away": 0.1188
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team C",
+          "detail": "The odds imply Team C 65%, draw 23%, Team D 12%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team C",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Overall team strength (Elo)",
+          "favours": "Team C",
+          "detail": "Rating gap 204 points"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team C",
+          "detail": "Goals model on its own, before bookmaker odds: Team C 2.09, Team D 0.74"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team C",
+          "detail": "Team C 2.6 pts/game vs Team D 1.8"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team C",
+          "detail": "Team C at home 2.6 pts/game, Team D away 1.2"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team C",
+          "detail": "Shot-on-target balance over last 10 games"
+        },
+        {
+          "factor": "Injuries / suspensions",
+          "favours": "Team D",
+          "detail": "Team C missing: Star Striker, First-choice Keeper"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T15:00:00Z",
+      "home": "Team U",
+      "away": "Team H",
+      "probabilities": {
+        "home": 0.0706,
+        "draw": 0.129,
+        "away": 0.8003
+      },
+      "most_likely": "away",
+      "confidence": "high",
+      "expected_goals": {
+        "home": 0.63,
+        "away": 2.78
+      },
+      "markets": {
+        "over_1_5": 0.852,
+        "over_2_5": 0.6596,
+        "over_3_5": 0.4449,
+        "btts": 0.4309,
+        "home_clean_sheet": 0.0712,
+        "away_clean_sheet": 0.5338,
+        "top_scorelines": [
+          {
+            "score": "0-2",
+            "prob": 0.1234
+          },
+          {
+            "score": "0-3",
+            "prob": 0.1179
+          },
+          {
+            "score": "0-1",
+            "prob": 0.0862
+          },
+          {
+            "score": "0-4",
+            "prob": 0.0845
+          },
+          {
+            "score": "1-2",
+            "prob": 0.0734
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 0.2,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.0756,
+        "draw": 0.1256,
+        "away": 0.7988
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team H",
+          "detail": "The odds imply Team U 8%, draw 13%, Team H 80%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team U",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Overall team strength (Elo)",
+          "favours": "Team H",
+          "detail": "Rating gap 371 points"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team H",
+          "detail": "Goals model on its own, before bookmaker odds: Team U 0.59, Team H 2.87"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team H",
+          "detail": "Team U 1.0 pts/game vs Team H 2.2"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team H",
+          "detail": "Team U at home 1.0 pts/game, Team H away 2.2"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team H",
+          "detail": "Shot-on-target balance over last 10 games"
+        },
+        {
+          "factor": "Head to head",
+          "favours": "Team H",
+          "detail": "Average goal difference -2.2 in last 4 meetings"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T17:00:00Z",
+      "home": "Team O",
+      "away": "Team R",
+      "probabilities": {
+        "home": 0.6353,
+        "draw": 0.2188,
+        "away": 0.1459
+      },
+      "most_likely": "home",
+      "confidence": "high",
+      "expected_goals": {
+        "home": 2.25,
+        "away": 1.1
+      },
+      "markets": {
+        "over_1_5": 0.8501,
+        "over_2_5": 0.6471,
+        "over_3_5": 0.4343,
+        "btts": 0.616,
+        "home_clean_sheet": 0.3259,
+        "away_clean_sheet": 0.0959,
+        "top_scorelines": [
+          {
+            "score": "2-1",
+            "prob": 0.1043
+          },
+          {
+            "score": "1-1",
+            "prob": 0.0974
+          },
+          {
+            "score": "2-0",
+            "prob": 0.0876
+          },
+          {
+            "score": "1-0",
+            "prob": 0.0817
+          },
+          {
+            "score": "3-1",
+            "prob": 0.0748
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 0.3,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.6395,
+        "draw": 0.225,
+        "away": 0.1355
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team O",
+          "detail": "The odds imply Team O 64%, draw 23%, Team R 14%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team O",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Overall team strength (Elo)",
+          "favours": "Team O",
+          "detail": "Rating gap 126 points"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team O",
+          "detail": "Goals model on its own, before bookmaker odds: Team O 2.15, Team R 1.19"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team O",
+          "detail": "Team O 1.4 pts/game vs Team R 0.4"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team O",
+          "detail": "Team O at home 1.4 pts/game, Team R away 0.2"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team O",
+          "detail": "Shot-on-target balance over last 10 games"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T17:00:00Z",
+      "home": "Team L",
+      "away": "Team T",
+      "probabilities": {
+        "home": 0.6255,
+        "draw": 0.272,
+        "away": 0.1025
+      },
+      "most_likely": "home",
+      "confidence": "high",
+      "expected_goals": {
+        "home": 1.56,
+        "away": 0.45
+      },
+      "markets": {
+        "over_1_5": 0.6015,
+        "over_2_5": 0.3273,
+        "over_3_5": 0.1506,
+        "btts": 0.2921,
+        "home_clean_sheet": 0.633,
+        "away_clean_sheet": 0.2225,
+        "top_scorelines": [
+          {
+            "score": "1-0",
+            "prob": 0.1909
+          },
+          {
+            "score": "2-0",
+            "prob": 0.157
+          },
+          {
+            "score": "0-0",
+            "prob": 0.1475
+          },
+          {
+            "score": "1-1",
+            "prob": 0.1044
+          },
+          {
+            "score": "3-0",
+            "prob": 0.0862
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 1.9,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.6144,
+        "draw": 0.2771,
+        "away": 0.1085
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team L",
+          "detail": "The odds imply Team L 61%, draw 28%, Team T 11%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team L",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Overall team strength (Elo)",
+          "favours": "Team L",
+          "detail": "Rating gap 196 points"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team L",
+          "detail": "Goals model on its own, before bookmaker odds: Team L 1.65, Team T 0.43"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team L",
+          "detail": "Team L 2.0 pts/game vs Team T 0.8"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team L",
+          "detail": "Team L at home 3.0 pts/game, Team T away 0.2"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team L",
+          "detail": "Shot-on-target balance over last 10 games"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T17:00:00Z",
+      "home": "Team V",
+      "away": "Team M",
+      "probabilities": {
+        "home": 0.5132,
+        "draw": 0.3103,
+        "away": 0.1765
+      },
+      "most_likely": "home",
+      "confidence": "medium",
+      "expected_goals": {
+        "home": 1.27,
+        "away": 0.61
+      },
+      "markets": {
+        "over_1_5": 0.5612,
+        "over_2_5": 0.2888,
+        "over_3_5": 0.1232,
+        "btts": 0.3293,
+        "home_clean_sheet": 0.5439,
+        "away_clean_sheet": 0.2874,
+        "top_scorelines": [
+          {
+            "score": "1-0",
+            "prob": 0.1847
+          },
+          {
+            "score": "0-0",
+            "prob": 0.1606
+          },
+          {
+            "score": "1-1",
+            "prob": 0.1236
+          },
+          {
+            "score": "2-0",
+            "prob": 0.1216
+          },
+          {
+            "score": "0-1",
+            "prob": 0.0935
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 1.2,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.498,
+        "draw": 0.3211,
+        "away": 0.1809
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team V",
+          "detail": "The odds imply Team V 50%, draw 32%, Team M 18%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team V",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Overall team strength (Elo)",
+          "favours": "Team V",
+          "detail": "Rating gap 138 points"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team V",
+          "detail": "Goals model on its own, before bookmaker odds: Team V 1.32, Team M 0.58"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team V",
+          "detail": "Team V 1.4 pts/game vs Team M 0.4"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team V",
+          "detail": "Team V at home 2.0 pts/game, Team M away 0.2"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team V",
+          "detail": "Shot-on-target balance over last 10 games"
+        },
+        {
+          "factor": "Head to head",
+          "favours": "Team V",
+          "detail": "Average goal difference +0.8 in last 6 meetings"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T17:00:00Z",
+      "home": "Team P",
+      "away": "Team A",
+      "probabilities": {
+        "home": 0.5336,
+        "draw": 0.2455,
+        "away": 0.2208
+      },
+      "most_likely": "home",
+      "confidence": "medium",
+      "expected_goals": {
+        "home": 1.5,
+        "away": 0.93
+      },
+      "markets": {
+        "over_1_5": 0.6946,
+        "over_2_5": 0.4398,
+        "over_3_5": 0.224,
+        "btts": 0.4719,
+        "home_clean_sheet": 0.3999,
+        "away_clean_sheet": 0.2101,
+        "top_scorelines": [
+          {
+            "score": "1-0",
+            "prob": 0.1508
+          },
+          {
+            "score": "1-1",
+            "prob": 0.1157
+          },
+          {
+            "score": "2-1",
+            "prob": 0.106
+          },
+          {
+            "score": "2-0",
+            "prob": 0.1012
+          },
+          {
+            "score": "0-0",
+            "prob": 0.0819
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 0.0,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.5575,
+        "draw": 0.24,
+        "away": 0.2026
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team P",
+          "detail": "The odds imply Team P 56%, draw 24%, Team A 20%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team P",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team P",
+          "detail": "Goals model on its own, before bookmaker odds: Team P 1.35, Team A 1.05"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team P",
+          "detail": "Shot-on-target balance over last 10 games"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T17:00:00Z",
+      "home": "Team E",
+      "away": "Team J",
+      "probabilities": {
+        "home": 0.3889,
+        "draw": 0.3447,
+        "away": 0.2665
+      },
+      "most_likely": "home",
+      "confidence": "low (close match)",
+      "expected_goals": {
+        "home": 0.74,
+        "away": 0.53
+      },
+      "markets": {
+        "over_1_5": 0.344,
+        "over_2_5": 0.1322,
+        "over_3_5": 0.035,
+        "btts": 0.1872,
+        "home_clean_sheet": 0.5848,
+        "away_clean_sheet": 0.478,
+        "top_scorelines": [
+          {
+            "score": "0-0",
+            "prob": 0.25
+          },
+          {
+            "score": "1-0",
+            "prob": 0.2284
+          },
+          {
+            "score": "0-1",
+            "prob": 0.1776
+          },
+          {
+            "score": "1-1",
+            "prob": 0.0868
+          },
+          {
+            "score": "2-0",
+            "prob": 0.0824
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 0.3,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.3974,
+        "draw": 0.3214,
+        "away": 0.2812
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team E",
+          "detail": "The odds imply Team E 40%, draw 32%, Team J 28%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team E",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team E",
+          "detail": "Goals model on its own, before bookmaker odds: Team E 0.72, Team J 0.48"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team J",
+          "detail": "Team E 0.6 pts/game vs Team J 1.8"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T19:00:00Z",
+      "home": "Team I",
+      "away": "Team Q",
+      "probabilities": {
+        "home": 0.5068,
+        "draw": 0.3579,
+        "away": 0.1353
+      },
+      "most_likely": "home",
+      "confidence": "medium",
+      "expected_goals": {
+        "home": 1.05,
+        "away": 0.37
+      },
+      "markets": {
+        "over_1_5": 0.4182,
+        "over_2_5": 0.174,
+        "over_3_5": 0.0591,
+        "btts": 0.1939,
+        "home_clean_sheet": 0.692,
+        "away_clean_sheet": 0.3687,
+        "top_scorelines": [
+          {
+            "score": "0-0",
+            "prob": 0.2545
+          },
+          {
+            "score": "1-0",
+            "prob": 0.2301
+          },
+          {
+            "score": "2-0",
+            "prob": 0.1348
+          },
+          {
+            "score": "0-1",
+            "prob": 0.0971
+          },
+          {
+            "score": "1-1",
+            "prob": 0.0942
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 0.0,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.4797,
+        "draw": 0.3778,
+        "away": 0.1425
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team I",
+          "detail": "The odds imply Team I 48%, draw 38%, Team Q 14%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team I",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Overall team strength (Elo)",
+          "favours": "Team I",
+          "detail": "Rating gap 171 points"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team I",
+          "detail": "Goals model on its own, before bookmaker odds: Team I 1.17, Team Q 0.32"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team I",
+          "detail": "Team I 2.0 pts/game vs Team Q 0.6"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team I",
+          "detail": "Team I at home 1.6 pts/game, Team Q away 0.8"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team I",
+          "detail": "Shot-on-target balance over last 10 games"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T19:00:00Z",
+      "home": "Team B",
+      "away": "Team N",
+      "probabilities": {
+        "home": 0.5335,
+        "draw": 0.2443,
+        "away": 0.2222
+      },
+      "most_likely": "home",
+      "confidence": "medium",
+      "expected_goals": {
+        "home": 1.43,
+        "away": 0.81
+      },
+      "markets": {
+        "over_1_5": 0.6506,
+        "over_2_5": 0.3904,
+        "over_3_5": 0.185,
+        "btts": 0.4114,
+        "home_clean_sheet": 0.4485,
+        "away_clean_sheet": 0.2374,
+        "top_scorelines": [
+          {
+            "score": "1-0",
+            "prob": 0.1611
+          },
+          {
+            "score": "2-0",
+            "prob": 0.1125
+          },
+          {
+            "score": "1-1",
+            "prob": 0.1109
+          },
+          {
+            "score": "0-0",
+            "prob": 0.0974
+          },
+          {
+            "score": "2-1",
+            "prob": 0.0914
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 1.4,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.5535,
+        "draw": 0.2387,
+        "away": 0.2078
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team B",
+          "detail": "The odds imply Team B 55%, draw 24%, Team N 21%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team B",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team B",
+          "detail": "Goals model on its own, before bookmaker odds: Team B 1.40, Team N 0.81"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team N",
+          "detail": "Team B 0.8 pts/game vs Team N 2.0"
+        },
+        {
+          "factor": "Home form vs away form",
+          "favours": "Team B",
+          "detail": "Team B at home 1.4 pts/game, Team N away 0.6"
+        },
+        {
+          "factor": "Head to head",
+          "favours": "Team B",
+          "detail": "Average goal difference +1.5 in last 6 meetings"
+        }
+      ]
+    },
+    {
+      "kickoff": "2025-11-28T19:00:00Z",
+      "home": "Team X",
+      "away": "Team G",
+      "probabilities": {
+        "home": 0.4822,
+        "draw": 0.244,
+        "away": 0.2738
+      },
+      "most_likely": "home",
+      "confidence": "medium",
+      "expected_goals": {
+        "home": 1.35,
+        "away": 0.95
+      },
+      "markets": {
+        "over_1_5": 0.6634,
+        "over_2_5": 0.4072,
+        "over_3_5": 0.1958,
+        "btts": 0.442,
+        "home_clean_sheet": 0.391,
+        "away_clean_sheet": 0.2567,
+        "top_scorelines": [
+          {
+            "score": "1-0",
+            "prob": 0.1485
+          },
+          {
+            "score": "1-1",
+            "prob": 0.1131
+          },
+          {
+            "score": "0-1",
+            "prob": 0.0984
+          },
+          {
+            "score": "2-0",
+            "prob": 0.095
+          },
+          {
+            "score": "2-1",
+            "prob": 0.0933
+          }
+        ]
+      },
+      "weather": {
+        "temp": 12.0,
+        "precip": 1.9,
+        "wind": 15.0
+      },
+      "bookmaker_probabilities": {
+        "home": 0.4878,
+        "draw": 0.2397,
+        "away": 0.2724
+      },
+      "factors": [
+        {
+          "factor": "Bookmaker odds",
+          "favours": "Team X",
+          "detail": "The odds imply Team X 49%, draw 24%, Team G 27%. They make up 77% of this prediction"
+        },
+        {
+          "factor": "Home advantage",
+          "favours": "Team X",
+          "detail": "Playing at home is worth roughly a third of a goal on average"
+        },
+        {
+          "factor": "Expected goals model",
+          "favours": "Team X",
+          "detail": "Goals model on its own, before bookmaker odds: Team X 1.28, Team G 0.98"
+        },
+        {
+          "factor": "Recent form (last 5)",
+          "favours": "Team G",
+          "detail": "Team X 1.2 pts/game vs Team G 2.4"
+        },
+        {
+          "factor": "Chance creation (shots on target)",
+          "favours": "Team G",
+          "detail": "Shot-on-target balance over last 10 games"
+        }
+      ]
+    }
+  ]
+}

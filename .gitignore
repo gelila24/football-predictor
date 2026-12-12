@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded data and API caches (rebuilt on each run)
+data/raw/
+data/cache/
+
+# Secrets
+.env
+.env.*
+
+# Editors / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
