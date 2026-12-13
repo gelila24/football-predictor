@@ -1,13 +1,13 @@
 {
   "league": "Premier League",
-  "generated_at": "2026-12-12T10:02:19.564199+00:00",
+  "generated_at": "2026-12-13T20:09:44.004298+00:00",
   "disclaimer": "Probabilities, not guarantees. For information and entertainment only.",
   "model_track_record": {
     "n": 900,
-    "accuracy": 0.5111111111111111,
-    "log_loss": 1.000360199118058,
-    "brier": 0.5993233051465616,
-    "rps": 0.20247667611224776,
+    "accuracy": 0.5088888888888888,
+    "log_loss": 1.0003817796703114,
+    "brier": 0.5993416009069463,
+    "rps": 0.20242119062137937,
     "bookmakers": {
       "n": 900,
       "accuracy": 0.51,
@@ -25,38 +25,38 @@
     "reliability": [
       {
         "bucket": "0-20%",
-        "n": 465,
-        "predicted": 0.148,
-        "actual": 0.148
+        "n": 476,
+        "predicted": 0.149,
+        "actual": 0.153
       },
       {
         "bucket": "20-35%",
-        "n": 1280,
-        "predicted": 0.262,
-        "actual": 0.278
+        "n": 1273,
+        "predicted": 0.263,
+        "actual": 0.277
       },
       {
         "bucket": "35-50%",
-        "n": 486,
-        "predicted": 0.419,
-        "actual": 0.412
+        "n": 481,
+        "predicted": 0.42,
+        "actual": 0.407
       },
       {
         "bucket": "50-65%",
-        "n": 311,
+        "n": 312,
         "predicted": 0.57,
-        "actual": 0.518
+        "actual": 0.526
       },
       {
         "bucket": "65-80%",
         "n": 139,
-        "predicted": 0.709,
-        "actual": 0.691
+        "predicted": 0.71,
+        "actual": 0.698
       },
       {
         "bucket": "80-100%",
         "n": 19,
-        "predicted": 0.836,
+        "predicted": 0.837,
         "actual": 0.947
       }
     ],
@@ -69,750 +69,71 @@
       {
         "season": "2025/26",
         "n": 380,
-        "accuracy": 0.49473684210526314
+        "accuracy": 0.4921052631578947
       },
       {
         "season": "2026/27",
         "n": 140,
-        "accuracy": 0.4714285714285714
+        "accuracy": 0.4642857142857143
       }
     ]
   },
   "blend_weights": {
-    "gbm": 0.183,
+    "gbm": 0.212,
     "logit": 0.0,
     "dc": 0.226,
-    "market": 0.591
+    "market": 0.562
   },
   "predictions": [
-    {
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home": "Fulham",
-      "away": "Brentford",
-      "probabilities": {
-        "home": 0.3288,
-        "draw": 0.27,
-        "away": 0.4012
-      },
-      "most_likely": "away",
-      "confidence": "low (close match)",
-      "expected_goals": {
-        "home": 1.18,
-        "away": 1.37
-      },
-      "markets": {
-        "over_1_5": 0.732,
-        "over_2_5": 0.4709,
-        "over_3_5": 0.2494,
-        "btts": 0.5183,
-        "home_clean_sheet": 0.2599,
-        "away_clean_sheet": 0.3077,
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "prob": 0.1289
-          },
-          {
-            "score": "0-1",
-            "prob": 0.094
-          },
-          {
-            "score": "1-0",
-            "prob": 0.0881
-          },
-          {
-            "score": "0-0",
-            "prob": 0.0859
-          },
-          {
-            "score": "1-2",
-            "prob": 0.0836
-          }
-        ]
-      },
-      "weather": {
-        "temp": 6.1,
-        "precip": 0.0,
-        "wind": 2.5
-      },
-      "bookmaker_probabilities": {
-        "home": 0.3122,
-        "draw": 0.2701,
-        "away": 0.4177
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Brentford",
-          "detail": "The odds imply Fulham 31%, draw 27%, Brentford 42%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Fulham",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Brentford",
-          "detail": "Rating gap 87 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Brentford",
-          "detail": "Goals model on its own, before bookmaker odds: Fulham 1.11, Brentford 1.42"
-        },
-        {
-          "factor": "Recent form (last 5)",
-          "favours": "Brentford",
-          "detail": "Fulham 0.8 pts/game vs Brentford 1.6"
-        },
-        {
-          "factor": "Chance creation (shots on target)",
-          "favours": "Fulham",
-          "detail": "Shot-on-target balance over last 10 games"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home": "Ipswich",
-      "away": "Newcastle",
-      "probabilities": {
-        "home": 0.277,
-        "draw": 0.2876,
-        "away": 0.4354
-      },
-      "most_likely": "away",
-      "confidence": "low (close match)",
-      "expected_goals": {
-        "home": 1.41,
-        "away": 1.87
-      },
-      "markets": {
-        "over_1_5": 0.851,
-        "over_2_5": 0.6282,
-        "over_3_5": 0.4216,
-        "btts": 0.6593,
-        "home_clean_sheet": 0.1562,
-        "away_clean_sheet": 0.2396,
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "prob": 0.1277
-          },
-          {
-            "score": "2-2",
-            "prob": 0.0775
-          },
-          {
-            "score": "1-2",
-            "prob": 0.0773
-          },
-          {
-            "score": "2-1",
-            "prob": 0.0731
-          },
-          {
-            "score": "0-2",
-            "prob": 0.0595
-          }
-        ]
-      },
-      "weather": {
-        "temp": 4.9,
-        "precip": 0.0,
-        "wind": 8.6
-      },
-      "bookmaker_probabilities": {
-        "home": 0.2675,
-        "draw": 0.263,
-        "away": 0.4695
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Newcastle",
-          "detail": "The odds imply Ipswich 27%, draw 26%, Newcastle 47%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Ipswich",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Newcastle",
-          "detail": "Rating gap 158 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Newcastle",
-          "detail": "Goals model on its own, before bookmaker odds: Ipswich 1.30, Newcastle 2.06"
-        },
-        {
-          "factor": "Recent form (last 5)",
-          "favours": "Newcastle",
-          "detail": "Ipswich 0.2 pts/game vs Newcastle 1.6"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home": "Liverpool",
-      "away": "Leeds",
-      "probabilities": {
-        "home": 0.5368,
-        "draw": 0.2408,
-        "away": 0.2224
-      },
-      "most_likely": "home",
-      "confidence": "medium",
-      "expected_goals": {
-        "home": 1.72,
-        "away": 1.06
-      },
-      "markets": {
-        "over_1_5": 0.7758,
-        "over_2_5": 0.5304,
-        "over_3_5": 0.3013,
-        "btts": 0.5446,
-        "home_clean_sheet": 0.3484,
-        "away_clean_sheet": 0.1747,
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "prob": 0.1148
-          },
-          {
-            "score": "2-1",
-            "prob": 0.1055
-          },
-          {
-            "score": "1-0",
-            "prob": 0.1029
-          },
-          {
-            "score": "2-0",
-            "prob": 0.095
-          },
-          {
-            "score": "0-0",
-            "prob": 0.0677
-          }
-        ]
-      },
-      "weather": {
-        "temp": 8.9,
-        "precip": 0.0,
-        "wind": 9.0
-      },
-      "bookmaker_probabilities": {
-        "home": 0.5114,
-        "draw": 0.2523,
-        "away": 0.2363
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Liverpool",
-          "detail": "The odds imply Liverpool 51%, draw 25%, Leeds 24%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Liverpool",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Liverpool",
-          "detail": "Rating gap 65 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Liverpool",
-          "detail": "Goals model on its own, before bookmaker odds: Liverpool 1.64, Leeds 1.11"
-        },
-        {
-          "factor": "Home form vs away form",
-          "favours": "Liverpool",
-          "detail": "Liverpool at home 1.8 pts/game, Leeds away 0.8"
-        },
-        {
-          "factor": "Head to head",
-          "favours": "Liverpool",
-          "detail": "Average goal difference +2.2 in last 6 meetings"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-12T17:30:00Z",
-      "home": "Man City",
-      "away": "Chelsea",
-      "probabilities": {
-        "home": 0.6086,
-        "draw": 0.2151,
-        "away": 0.1763
-      },
-      "most_likely": "home",
-      "confidence": "high",
-      "expected_goals": {
-        "home": 2.2,
-        "away": 1.11
-      },
-      "markets": {
-        "over_1_5": 0.851,
-        "over_2_5": 0.6417,
-        "over_3_5": 0.4212,
-        "btts": 0.6016,
-        "home_clean_sheet": 0.3316,
-        "away_clean_sheet": 0.1127,
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "prob": 0.0983
-          },
-          {
-            "score": "2-1",
-            "prob": 0.0955
-          },
-          {
-            "score": "2-0",
-            "prob": 0.0881
-          },
-          {
-            "score": "3-1",
-            "prob": 0.0711
-          },
-          {
-            "score": "1-0",
-            "prob": 0.0704
-          }
-        ]
-      },
-      "weather": {
-        "temp": 8.8,
-        "precip": 0.2,
-        "wind": 12.6
-      },
-      "bookmaker_probabilities": {
-        "home": 0.5909,
-        "draw": 0.2121,
-        "away": 0.197
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Man City",
-          "detail": "The odds imply Man City 59%, draw 21%, Chelsea 20%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Man City",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Man City",
-          "detail": "Rating gap 143 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Man City",
-          "detail": "Goals model on its own, before bookmaker odds: Man City 2.23, Chelsea 1.08"
-        },
-        {
-          "factor": "Home form vs away form",
-          "favours": "Man City",
-          "detail": "Man City at home 2.0 pts/game, Chelsea away 0.6"
-        },
-        {
-          "factor": "Head to head",
-          "favours": "Man City",
-          "detail": "Average goal difference +1.2 in last 6 meetings"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Arsenal",
-      "away": "Bournemouth",
-      "probabilities": {
-        "home": 0.5892,
-        "draw": 0.2432,
-        "away": 0.1676
-      },
-      "most_likely": "home",
-      "confidence": "medium",
-      "expected_goals": {
-        "home": 1.72,
-        "away": 0.77
-      },
-      "markets": {
-        "over_1_5": 0.7191,
-        "over_2_5": 0.4548,
-        "over_3_5": 0.2381,
-        "btts": 0.4419,
-        "home_clean_sheet": 0.4643,
-        "away_clean_sheet": 0.1843,
-        "top_scorelines": [
-          {
-            "score": "1-0",
-            "prob": 0.1311
-          },
-          {
-            "score": "2-0",
-            "prob": 0.1238
-          },
-          {
-            "score": "1-1",
-            "prob": 0.114
-          },
-          {
-            "score": "2-1",
-            "prob": 0.0916
-          },
-          {
-            "score": "0-0",
-            "prob": 0.0905
-          }
-        ]
-      },
-      "weather": {
-        "temp": 9.3,
-        "precip": 0.0,
-        "wind": 11.2
-      },
-      "bookmaker_probabilities": {
-        "home": 0.594,
-        "draw": 0.2329,
-        "away": 0.1732
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Arsenal",
-          "detail": "The odds imply Arsenal 59%, draw 23%, Bournemouth 17%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Arsenal",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Arsenal",
-          "detail": "Rating gap 132 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Arsenal",
-          "detail": "Goals model on its own, before bookmaker odds: Arsenal 1.75, Bournemouth 0.74"
-        },
-        {
-          "factor": "Recent form (last 5)",
-          "favours": "Bournemouth",
-          "detail": "Arsenal 1.4 pts/game vs Bournemouth 2.0"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Brighton",
-      "away": "Everton",
-      "probabilities": {
-        "home": 0.5497,
-        "draw": 0.2609,
-        "away": 0.1893
-      },
-      "most_likely": "home",
-      "confidence": "medium",
-      "expected_goals": {
-        "home": 1.6,
-        "away": 0.85
-      },
-      "markets": {
-        "over_1_5": 0.7126,
-        "over_2_5": 0.4449,
-        "over_3_5": 0.2299,
-        "btts": 0.464,
-        "home_clean_sheet": 0.4304,
-        "away_clean_sheet": 0.1996,
-        "top_scorelines": [
-          {
-            "score": "1-0",
-            "prob": 0.1309
-          },
-          {
-            "score": "1-1",
-            "prob": 0.123
-          },
-          {
-            "score": "2-0",
-            "prob": 0.1129
-          },
-          {
-            "score": "2-1",
-            "prob": 0.0966
-          },
-          {
-            "score": "0-0",
-            "prob": 0.0941
-          }
-        ]
-      },
-      "weather": {
-        "temp": 9.6,
-        "precip": 0.0,
-        "wind": 13.7
-      },
-      "bookmaker_probabilities": {
-        "home": 0.556,
-        "draw": 0.2397,
-        "away": 0.2043
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Brighton",
-          "detail": "The odds imply Brighton 56%, draw 24%, Everton 20%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Brighton",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Brighton",
-          "detail": "Rating gap 87 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Brighton",
-          "detail": "Goals model on its own, before bookmaker odds: Brighton 1.58, Everton 0.86"
-        },
-        {
-          "factor": "Home form vs away form",
-          "favours": "Brighton",
-          "detail": "Brighton at home 2.0 pts/game, Everton away 0.8"
-        },
-        {
-          "factor": "Chance creation (shots on target)",
-          "favours": "Brighton",
-          "detail": "Shot-on-target balance over last 10 games"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-13T14:00:00Z",
-      "home": "Sunderland",
-      "away": "Nott'm Forest",
-      "probabilities": {
-        "home": 0.2664,
-        "draw": 0.3131,
-        "away": 0.4205
-      },
-      "most_likely": "away",
-      "confidence": "low (close match)",
-      "expected_goals": {
-        "home": 0.91,
-        "away": 1.17
-      },
-      "markets": {
-        "over_1_5": 0.6265,
-        "over_2_5": 0.3462,
-        "over_3_5": 0.1558,
-        "btts": 0.4233,
-        "home_clean_sheet": 0.3045,
-        "away_clean_sheet": 0.4057,
-        "top_scorelines": [
-          {
-            "score": "0-1",
-            "prob": 0.1447
-          },
-          {
-            "score": "1-1",
-            "prob": 0.1412
-          },
-          {
-            "score": "0-0",
-            "prob": 0.1335
-          },
-          {
-            "score": "1-0",
-            "prob": 0.0953
-          },
-          {
-            "score": "0-2",
-            "prob": 0.0862
-          }
-        ]
-      },
-      "weather": {
-        "temp": 9.0,
-        "precip": 0.0,
-        "wind": 15.5
-      },
-      "bookmaker_probabilities": {
-        "home": 0.2552,
-        "draw": 0.3019,
-        "away": 0.4429
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Nott'm Forest",
-          "detail": "The odds imply Sunderland 26%, draw 30%, Nott'm Forest 44%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Sunderland",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Nott'm Forest",
-          "detail": "Rating gap 48 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Nott'm Forest",
-          "detail": "Goals model on its own, before bookmaker odds: Sunderland 0.99, Nott'm Forest 1.07"
-        },
-        {
-          "factor": "Chance creation (shots on target)",
-          "favours": "Nott'm Forest",
-          "detail": "Shot-on-target balance over last 10 games"
-        }
-      ]
-    },
-    {
-      "kickoff": "2026-12-13T16:30:00Z",
-      "home": "Coventry",
-      "away": "Aston Villa",
-      "probabilities": {
-        "home": 0.2475,
-        "draw": 0.2667,
-        "away": 0.4858
-      },
-      "most_likely": "away",
-      "confidence": "medium",
-      "expected_goals": {
-        "home": 1.33,
-        "away": 1.91
-      },
-      "markets": {
-        "over_1_5": 0.8457,
-        "over_2_5": 0.6244,
-        "over_3_5": 0.4106,
-        "btts": 0.6446,
-        "home_clean_sheet": 0.147,
-        "away_clean_sheet": 0.2615,
-        "top_scorelines": [
-          {
-            "score": "1-1",
-            "prob": 0.1198
-          },
-          {
-            "score": "1-2",
-            "prob": 0.0904
-          },
-          {
-            "score": "2-2",
-            "prob": 0.0701
-          },
-          {
-            "score": "0-2",
-            "prob": 0.0686
-          },
-          {
-            "score": "2-1",
-            "prob": 0.0643
-          }
-        ]
-      },
-      "weather": {
-        "temp": 8.1,
-        "precip": 0.0,
-        "wind": 11.9
-      },
-      "bookmaker_probabilities": {
-        "home": 0.2583,
-        "draw": 0.2634,
-        "away": 0.4784
-      },
-      "factors": [
-        {
-          "factor": "Bookmaker odds",
-          "favours": "Aston Villa",
-          "detail": "The odds imply Coventry 26%, draw 26%, Aston Villa 48%. They make up 59% of this prediction"
-        },
-        {
-          "factor": "Home advantage",
-          "favours": "Coventry",
-          "detail": "Playing at home is worth roughly a third of a goal on average"
-        },
-        {
-          "factor": "Overall team strength (Elo)",
-          "favours": "Aston Villa",
-          "detail": "Rating gap 128 points"
-        },
-        {
-          "factor": "Expected goals model",
-          "favours": "Aston Villa",
-          "detail": "Goals model on its own, before bookmaker odds: Coventry 1.32, Aston Villa 1.95"
-        }
-      ]
-    },
     {
       "kickoff": "2026-12-13T19:00:00Z",
       "home": "Crystal Palace",
       "away": "Man United",
       "probabilities": {
-        "home": 0.2959,
-        "draw": 0.2301,
-        "away": 0.474
+        "home": 0.2964,
+        "draw": 0.2359,
+        "away": 0.4677
       },
       "most_likely": "away",
-      "confidence": "medium",
+      "confidence": "low (close match)",
       "expected_goals": {
-        "home": 1.5,
-        "away": 1.86
+        "home": 1.51,
+        "away": 1.85
       },
       "markets": {
-        "over_1_5": 0.8578,
-        "over_2_5": 0.6558,
-        "over_3_5": 0.4312,
-        "btts": 0.6644,
-        "home_clean_sheet": 0.153,
-        "away_clean_sheet": 0.2246,
+        "over_1_5": 0.8575,
+        "over_2_5": 0.6538,
+        "over_3_5": 0.4307,
+        "btts": 0.6656,
+        "home_clean_sheet": 0.1543,
+        "away_clean_sheet": 0.2232,
         "top_scorelines": [
           {
             "score": "1-1",
-            "prob": 0.1007
+            "prob": 0.1032
           },
           {
             "score": "1-2",
-            "prob": 0.1006
+            "prob": 0.0992
           },
           {
             "score": "2-1",
-            "prob": 0.0672
+            "prob": 0.0673
           },
           {
             "score": "2-2",
-            "prob": 0.0638
+            "prob": 0.0654
           },
           {
             "score": "0-2",
-            "prob": 0.0626
+            "prob": 0.0618
           }
         ]
       },
       "weather": {
-        "temp": 7.4,
+        "temp": 7.6,
         "precip": 0.0,
-        "wind": 10.4
+        "wind": 8.3
       },
       "bookmaker_probabilities": {
         "home": 0.3046,
@@ -823,7 +144,7 @@
         {
           "factor": "Bookmaker odds",
           "favours": "Man United",
-          "detail": "The odds imply Crystal Palace 30%, draw 25%, Man United 44%. They make up 59% of this prediction"
+          "detail": "The odds imply Crystal Palace 30%, draw 25%, Man United 44%. They make up 56% of this prediction"
         },
         {
           "factor": "Home advantage",
@@ -862,48 +183,48 @@
       "home": "Hull",
       "away": "Tottenham",
       "probabilities": {
-        "home": 0.2839,
-        "draw": 0.2634,
-        "away": 0.4527
+        "home": 0.2893,
+        "draw": 0.2621,
+        "away": 0.4486
       },
       "most_likely": "away",
       "confidence": "low (close match)",
       "expected_goals": {
-        "home": 1.06,
+        "home": 1.07,
         "away": 1.17
       },
       "markets": {
-        "over_1_5": 0.653,
-        "over_2_5": 0.3933,
-        "over_3_5": 0.1785,
-        "btts": 0.443,
-        "home_clean_sheet": 0.2883,
-        "away_clean_sheet": 0.3734,
+        "over_1_5": 0.6536,
+        "over_2_5": 0.3941,
+        "over_3_5": 0.179,
+        "btts": 0.4425,
+        "home_clean_sheet": 0.2913,
+        "away_clean_sheet": 0.3705,
         "top_scorelines": [
           {
             "score": "0-1",
-            "prob": 0.1673
+            "prob": 0.1658
           },
           {
             "score": "1-1",
-            "prob": 0.1215
+            "prob": 0.1209
           },
           {
             "score": "1-2",
-            "prob": 0.1161
+            "prob": 0.1151
           },
           {
             "score": "0-0",
-            "prob": 0.1048
+            "prob": 0.1043
           },
           {
-            "score": "0-2",
-            "prob": 0.0768
+            "score": "1-0",
+            "prob": 0.0763
           }
         ]
       },
       "weather": {
-        "temp": 10.4,
+        "temp": 11.5,
         "precip": 0.0,
         "wind": 20.9
       },
@@ -916,7 +237,7 @@
         {
           "factor": "Bookmaker odds",
           "favours": "Tottenham",
-          "detail": "The odds imply Hull 21%, draw 25%, Tottenham 54%. They make up 59% of this prediction"
+          "detail": "The odds imply Hull 21%, draw 25%, Tottenham 54%. They make up 56% of this prediction"
         },
         {
           "factor": "Home advantage",
