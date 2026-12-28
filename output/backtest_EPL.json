@@ -55,26 +55,26 @@
     "2627": {
       "ensemble": {
         "n": 160,
-        "accuracy": 0.48125,
-        "log_loss": 1.0302927291875708,
-        "brier": 0.6189213128200158,
-        "rps": 0.20662271029980808
+        "accuracy": 0.475,
+        "log_loss": 1.0289828535736796,
+        "brier": 0.6179630751142071,
+        "rps": 0.20643798169200234
       },
       "weights": {
-        "gbm": 0.0,
-        "logit": 0.134,
-        "dc": 0.058,
-        "market": 0.807
+        "gbm": 0.035,
+        "logit": 0.168,
+        "dc": 0.059,
+        "market": 0.738
       },
       "calibration_scale": {
-        "home": 1.116,
-        "draw": 0.971,
-        "away": 1.072
+        "home": 1.117,
+        "draw": 0.965,
+        "away": 1.073
       },
       "calibration_offset": {
-        "home": 0.006,
-        "draw": -0.032,
-        "away": 0.026
+        "home": 0.008,
+        "draw": -0.035,
+        "away": 0.028
       },
       "calibration_matches": 1140
     }
@@ -82,38 +82,38 @@
   "overall": {
     "ensemble": {
       "n": 920,
-      "accuracy": 0.5119565217391304,
-      "log_loss": 0.9994049453280145,
-      "brier": 0.5987155210451076,
-      "rps": 0.20225238164716958
+      "accuracy": 0.5108695652173914,
+      "log_loss": 0.9991771408734247,
+      "brier": 0.5985488710093148,
+      "rps": 0.20222025493276855
     },
     "ensemble_uncalibrated": {
       "n": 920,
-      "accuracy": 0.5119565217391304,
-      "log_loss": 0.9994049453280145,
-      "brier": 0.5987155210451076,
-      "rps": 0.20225238164716958
+      "accuracy": 0.5108695652173914,
+      "log_loss": 0.9991771408734247,
+      "brier": 0.5985488710093148,
+      "rps": 0.20222025493276855
     },
     "gbm": {
       "n": 920,
-      "accuracy": 0.4934782608695652,
-      "log_loss": 1.031919353914881,
-      "brier": 0.6186037920983073,
-      "rps": 0.20910186623057828
+      "accuracy": 0.4945652173913043,
+      "log_loss": 1.0298620508679492,
+      "brier": 0.6159305206066544,
+      "rps": 0.20782619249033507
     },
     "logit": {
       "n": 920,
-      "accuracy": 0.4815217391304348,
-      "log_loss": 1.0248680610851753,
-      "brier": 0.6132873505543701,
-      "rps": 0.20672711650388248
+      "accuracy": 0.48478260869565215,
+      "log_loss": 1.0226897132655395,
+      "brier": 0.6115742218175242,
+      "rps": 0.20616734810805215
     },
     "dc": {
       "n": 920,
       "accuracy": 0.5032608695652174,
-      "log_loss": 1.0162712726506693,
-      "brier": 0.6053149607567276,
-      "rps": 0.20604857688980394
+      "log_loss": 1.0162712940433958,
+      "brier": 0.6053149786382204,
+      "rps": 0.20604858361206296
     },
     "market": {
       "n": 920,
@@ -133,76 +133,76 @@
   "calibration": [
     {
       "bucket": "0-20%",
-      "n": 474,
+      "n": 477,
       "predicted": 0.148,
-      "actual": 0.148
+      "actual": 0.147
     },
     {
       "bucket": "20-35%",
-      "n": 1312,
+      "n": 1307,
       "predicted": 0.262,
-      "actual": 0.277
+      "actual": 0.279
     },
     {
       "bucket": "35-50%",
       "n": 494,
-      "predicted": 0.42,
-      "actual": 0.413
+      "predicted": 0.419,
+      "actual": 0.411
     },
     {
       "bucket": "50-65%",
-      "n": 318,
-      "predicted": 0.569,
-      "actual": 0.519
+      "n": 319,
+      "predicted": 0.568,
+      "actual": 0.517
     },
     {
       "bucket": "65-80%",
-      "n": 143,
+      "n": 144,
       "predicted": 0.709,
-      "actual": 0.692
+      "actual": 0.694
     },
     {
       "bucket": "80-100%",
       "n": 19,
-      "predicted": 0.836,
+      "predicted": 0.837,
       "actual": 0.947
     }
   ],
   "calibration_uncalibrated": [
     {
       "bucket": "0-20%",
-      "n": 474,
+      "n": 477,
       "predicted": 0.148,
-      "actual": 0.148
+      "actual": 0.147
     },
     {
       "bucket": "20-35%",
-      "n": 1312,
+      "n": 1307,
       "predicted": 0.262,
-      "actual": 0.277
+      "actual": 0.279
     },
     {
       "bucket": "35-50%",
       "n": 494,
-      "predicted": 0.42,
-      "actual": 0.413
+      "predicted": 0.419,
+      "actual": 0.411
     },
     {
       "bucket": "50-65%",
-      "n": 318,
-      "predicted": 0.569,
-      "actual": 0.519
+      "n": 319,
+      "predicted": 0.568,
+      "actual": 0.517
     },
     {
       "bucket": "65-80%",
-      "n": 143,
+      "n": 144,
       "predicted": 0.709,
-      "actual": 0.692
+      "actual": 0.694
     },
     {
       "bucket": "80-100%",
       "n": 19,
-      "predicted": 0.836,
+      "predicted": 0.837,
       "actual": 0.947
     }
   ],
@@ -210,33 +210,33 @@
     "home": [
       {
         "bucket": "0-20%",
-        "n": 78,
-        "predicted": 0.151,
-        "actual": 0.103
+        "n": 79,
+        "predicted": 0.152,
+        "actual": 0.114
       },
       {
         "bucket": "20-35%",
-        "n": 219,
+        "n": 217,
         "predicted": 0.275,
-        "actual": 0.256
+        "actual": 0.253
       },
       {
         "bucket": "35-50%",
-        "n": 282,
-        "predicted": 0.421,
-        "actual": 0.422
+        "n": 281,
+        "predicted": 0.42,
+        "actual": 0.42
       },
       {
         "bucket": "50-65%",
-        "n": 210,
-        "predicted": 0.572,
-        "actual": 0.519
+        "n": 211,
+        "predicted": 0.571,
+        "actual": 0.517
       },
       {
         "bucket": "65-80%",
-        "n": 114,
-        "predicted": 0.713,
-        "actual": 0.675
+        "n": 115,
+        "predicted": 0.712,
+        "actual": 0.678
       },
       {
         "bucket": "80-100%",
@@ -248,35 +248,35 @@
     "draw": [
       {
         "bucket": "0-20%",
-        "n": 148,
-        "predicted": 0.165,
-        "actual": 0.203
+        "n": 147,
+        "predicted": 0.164,
+        "actual": 0.197
       },
       {
         "bucket": "20-35%",
-        "n": 772,
+        "n": 773,
         "predicted": 0.254,
-        "actual": 0.277
+        "actual": 0.278
       }
     ],
     "away": [
       {
         "bucket": "0-20%",
-        "n": 248,
-        "predicted": 0.137,
-        "actual": 0.129
+        "n": 251,
+        "predicted": 0.138,
+        "actual": 0.127
       },
       {
         "bucket": "20-35%",
-        "n": 321,
+        "n": 317,
         "predicted": 0.274,
-        "actual": 0.293
+        "actual": 0.297
       },
       {
         "bucket": "35-50%",
-        "n": 212,
+        "n": 213,
         "predicted": 0.418,
-        "actual": 0.401
+        "actual": 0.399
       },
       {
         "bucket": "50-65%",
