@@ -2,10 +2,10 @@
 
 | model | n | accuracy | log-loss | Brier | RPS |
 |---|---|---|---|---|---|
-| ensemble | 940 | 0.515 | 0.9979 | 0.5978 | 0.2016 |
-| ensemble_uncalibrated | 940 | 0.515 | 0.9979 | 0.5978 | 0.2016 |
-| gbm | 940 | 0.502 | 1.0253 | 0.6147 | 0.2072 |
-| logit | 940 | 0.486 | 1.0254 | 0.6132 | 0.2064 |
+| ensemble | 940 | 0.514 | 0.9981 | 0.5979 | 0.2016 |
+| ensemble_uncalibrated | 940 | 0.514 | 0.9981 | 0.5979 | 0.2016 |
+| gbm | 940 | 0.498 | 1.0235 | 0.6148 | 0.2076 |
+| logit | 940 | 0.483 | 1.0266 | 0.6141 | 0.2069 |
 | dc | 940 | 0.503 | 1.0160 | 0.6053 | 0.2058 |
 | market | 940 | 0.514 | 0.9987 | 0.5982 | 0.2017 |
 | always_base_rates | 940 | 0.415 | 1.0817 | 0.6553 | 0.2300 |
@@ -18,10 +18,10 @@ Gap = actual minus predicted; negative means overconfident.
 | bucket | n | predicted | actual | gap |
 |---|---|---|---|---|
 | 0-20% | 486 | 0.149 | 0.146 | -0.3 pts |
-| 20-35% | 1340 | 0.262 | 0.276 | +1.4 pts |
-| 35-50% | 502 | 0.420 | 0.416 | -0.4 pts |
-| 50-65% | 330 | 0.569 | 0.524 | -4.5 pts |
-| 65-80% | 143 | 0.710 | 0.692 | -1.8 pts |
+| 20-35% | 1337 | 0.262 | 0.277 | +1.5 pts |
+| 35-50% | 505 | 0.419 | 0.418 | -0.1 pts |
+| 50-65% | 329 | 0.569 | 0.517 | -5.2 pts |
+| 65-80% | 144 | 0.709 | 0.694 | -1.5 pts |
 | 80-100% | 19 | 0.836 | 0.947 | +11.1 pts |
 
 ## Calibration: ensemble before calibration step
@@ -29,10 +29,10 @@ Gap = actual minus predicted; negative means overconfident.
 | bucket | n | predicted | actual | gap |
 |---|---|---|---|---|
 | 0-20% | 486 | 0.149 | 0.146 | -0.3 pts |
-| 20-35% | 1340 | 0.262 | 0.276 | +1.4 pts |
-| 35-50% | 502 | 0.420 | 0.416 | -0.4 pts |
-| 50-65% | 330 | 0.569 | 0.524 | -4.5 pts |
-| 65-80% | 143 | 0.710 | 0.692 | -1.8 pts |
+| 20-35% | 1337 | 0.262 | 0.277 | +1.5 pts |
+| 35-50% | 505 | 0.419 | 0.418 | -0.1 pts |
+| 50-65% | 329 | 0.569 | 0.517 | -5.2 pts |
+| 65-80% | 144 | 0.709 | 0.694 | -1.5 pts |
 | 80-100% | 19 | 0.836 | 0.947 | +11.1 pts |
 
 ## Calibration: bookmaker odds alone
@@ -53,27 +53,27 @@ Gap = actual minus predicted; negative means overconfident.
 | bucket | n | predicted | actual | gap |
 |---|---|---|---|---|
 | 0-20% | 85 | 0.153 | 0.106 | -4.7 pts |
-| 20-35% | 226 | 0.275 | 0.243 | -3.2 pts |
-| 35-50% | 285 | 0.420 | 0.421 | +0.1 pts |
-| 50-65% | 214 | 0.572 | 0.523 | -4.9 pts |
-| 65-80% | 113 | 0.714 | 0.681 | -3.3 pts |
+| 20-35% | 224 | 0.275 | 0.246 | -2.9 pts |
+| 35-50% | 286 | 0.419 | 0.423 | +0.4 pts |
+| 50-65% | 214 | 0.571 | 0.514 | -5.7 pts |
+| 65-80% | 114 | 0.713 | 0.684 | -2.9 pts |
 | 80-100% | 17 | 0.839 | 1.000 | +16.1 pts |
 
 **draw**
 
 | bucket | n | predicted | actual | gap |
 |---|---|---|---|---|
-| 0-20% | 150 | 0.165 | 0.200 | +3.5 pts |
-| 20-35% | 790 | 0.254 | 0.278 | +2.4 pts |
+| 0-20% | 149 | 0.165 | 0.201 | +3.6 pts |
+| 20-35% | 791 | 0.254 | 0.278 | +2.4 pts |
 
 **away**
 
 | bucket | n | predicted | actual | gap |
 |---|---|---|---|---|
-| 0-20% | 251 | 0.138 | 0.127 | -1.1 pts |
-| 20-35% | 324 | 0.275 | 0.293 | +1.8 pts |
-| 35-50% | 217 | 0.419 | 0.410 | -0.9 pts |
-| 50-65% | 116 | 0.565 | 0.526 | -3.9 pts |
+| 0-20% | 252 | 0.138 | 0.127 | -1.1 pts |
+| 20-35% | 322 | 0.275 | 0.295 | +2.0 pts |
+| 35-50% | 219 | 0.419 | 0.411 | -0.8 pts |
+| 50-65% | 115 | 0.565 | 0.522 | -4.3 pts |
 | 65-80% | 30 | 0.695 | 0.733 | +3.8 pts |
 
 
@@ -111,4 +111,4 @@ Gap = actual minus predicted; negative means overconfident.
 
 - 2425: accuracy 0.542, log-loss 0.9706, weights {'gbm': 0.0, 'logit': 0.0, 'dc': 0.0, 'market': 1.0}, calibration scale {'home': 1.051, 'draw': 1.044, 'away': 1.101}, offset {'home': 0.026, 'draw': -0.037, 'away': 0.011} (learned on 1140 matches)
 - 2526: accuracy 0.495, log-loss 1.0153, weights {'gbm': 0.0, 'logit': 0.0, 'dc': 0.0, 'market': 1.0}, calibration scale {'home': 1.056, 'draw': 1.011, 'away': 1.077}, offset {'home': 0.016, 'draw': -0.033, 'away': 0.017} (learned on 1140 matches)
-- 2627: accuracy 0.500, log-loss 1.0192, weights {'gbm': 0.069, 'logit': 0.091, 'dc': 0.048, 'market': 0.792}, calibration scale {'home': 1.116, 'draw': 0.974, 'away': 1.069}, offset {'home': 0.009, 'draw': -0.027, 'away': 0.019} (learned on 1140 matches)
+- 2627: accuracy 0.494, log-loss 1.0202, weights {'gbm': 0.066, 'logit': 0.112, 'dc': 0.053, 'market': 0.769}, calibration scale {'home': 1.117, 'draw': 0.975, 'away': 1.067}, offset {'home': 0.008, 'draw': -0.024, 'away': 0.017} (learned on 1140 matches)
